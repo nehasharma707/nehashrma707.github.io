@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neha Sharma | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero">
+    <img src="mee.jpg" alt="Neha Sharma" class="profile-pic">
+
+    <h1>Neha Sharma</h1>
+    <h3>Computer Science Undergraduate | Software Developer</h3>
+    <p>
+        Passionate about building real-world applications using Java,
+        Web Technologies, Machine Learning, and Linux.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#projects">View Projects</a>
+        <a href="resume.pdf" download>Download Resume</a>
+    </div>
+</section>
+
+<header>
+    <h1>Neha Sharma</h1>
+    <p>Computer Science Student | C++ | Java | Web Development | ML</p>
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+    I am a Computer Science undergraduate with a strong interest in software development,
+    problem solving, and building real-world applications. I have hands-on experience in
+    Java, web development, and machine learning, and I enjoy applying theoretical concepts
+    to practical projects.
+</p>
+
+<p>
+    I have worked on projects such as Online Banking System, Job Portal, Face Recognition,
+    and multi-disease prediction systems, which helped me strengthen my understanding of
+    data structures, object-oriented programming, and system design.
+</p>
+
+<p>
+    I am also familiar with Linux and comfortable working with command-line tools and basic
+    system operations. I am a quick learner, adaptable, and continuously improving my
+    technical skills to prepare for industry-level opportunities.
+</p>
+
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Java</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>C++</li>
+        <li>SQL, MySQL</li>
+        <li>Python (Basics, ML)</li>
+        <li>Data Structures & Algorithms (Basic)</li>
+        <li>Problem Solving</li>
+        <li>Linux (Basic Commands, File System)</li>
+        <li>OOPs Concepts</li>
+    </ul>
+</section>
+
+<section class="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Online Banking System</h3>
+        <p>Java-based application with secure user authentication,
+           account management, and transaction handling.</p>
+    </div>
+
+    <div class="project">
+        <h3>Job Portal System</h3>
+        <p>Developed using Java, HTML, CSS, and Database.
+           Allows recruiters to post jobs and users to apply.</p>
+    </div>
+
+    <div class="project">
+        <h3>Multi-Disease Prediction System</h3>
+        <p>Machine learning model for predicting diseases like
+           diabetes and heart disease using clinical data.</p>
+    </div>
+</section>
+
+<section class="education">
+    <h2>Education</h2>
+    <p>B.Tech in Computer Science<br>
+       Chandigarh University | 5th Semester</p>
+</section>
+
+<section class="contact"
+         onclick="window.open('https://www.linkedin.com/in/nehasharma707/', '_blank')">
+    <h2>Contact</h2>
+
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:nehasharma11107@gmail.com" onclick="event.stopPropagation()">
+            nehasharma11107@gmail.com
+        </a>
+    </p>
+
+    <p>
+    <strong>LinkedIn:</strong>
+    <a href="https://www.linkedin.com/in/nehasharma707/"
+       target="_blank"
+       onclick="event.stopPropagation()">
+        linkedin.com/in/nehasharma707
+    </a>
+    </p>
+
+
+    <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/nehashrma707"
+           target="_blank"
+           onclick="event.stopPropagation()">
+            github.com/nehashrma707
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 Neha Sharma</p>
+</footer>
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+            sec.style.opacity = 1;
+            sec.style.transform = "translateY(0)";
+        }
+    });
+});
+</script>
+
+</body>
+</html>
